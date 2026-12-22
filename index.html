@@ -1,265 +1,29 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
-
-    <head>
-        <!--基礎設置-->
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!--這裡中間會是分頁上方的字-->
-        <title>長得像學妹的學弟和長得像學長的學姐｜遊戲官網</title>
-        <meta name="description" content="一場認錯身分的相遇，展開意想不到的校園日常。認識角色、探索故事，立即試玩結合角色互動與小遊戲的 2D 視覺小說。">
-
-        <!--導入css-->
-        <!-- 先載入共用樣式，再載入本頁樣式；後載入者可調整相同選擇器。 -->
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/index.css">
-    </head>
-
-    <body>
-        <a class="skip-link" href="#main-content">跳至主要內容</a>
-
-        <!--上方導覽列 -->
-        <!-- 四個頁面共用此導覽結構，main.js 會標記目前頁面並控制手機選單。 -->
-        <header>
-            <!--logo-->
-            <div class="logo">
-                <a href="index.html">
-                    <img src="./images/logo.jpg" alt="長得像學妹的學弟和長得像學長的學姐 首頁">
-                </a>
-            </div>
-
-            <!--漢堡選單按鈕-->
-            <button class="menu-button" id="menu-button" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="main-nav">
-                ☰
-            </button>
-
-            <!--選單內容-->
-            <nav id="main-nav" aria-label="主要導覽">
-                <a href="index.html">首頁</a>
-                <a href="about.html">介紹</a>
-                <a href="story.html">世界觀</a>
-                <a href="character.html">角色</a>
-            </nav>
-
-        </header>
-
-        <!--首頁-->
-        <main id="main-content" tabindex="-1">
-
-            <!--主要顯示區(第一印象)-->
-            <section class="hero">
-
-                <div class="hero-image">
-                    <img src="./images/home/hero-img.png" alt="遊戲主視覺" fetchpriority="high">
-                </div>
-
-                <!-- 提示位於圖片下方，可點擊平滑下滑至 home-news。 -->
-                <div class="hero-gradient" id="hero-gradient">
-                    <a class="scroll-hint" id="scroll-hint" href="#home-news">
-                        <p>下滑查看更多</p>
-                        <span aria-hidden="true">↓</span>
-                    </a>
-                </div>
-
-                <h1>
-                    長得像學妹的學弟<br>
-                    和長得像學長的學姐
-                </h1>
-
-                <p>一場認錯身分的相遇，展開意想不到的校園日常。</p>
-                <a href="./demo/index.html" class="hero-play">立即試玩</a>
-
-
-            </section>
-
-            <!--公告-->
-            <section class="news" id="home-news">
-
-                <div class="section-title">
-                    <h2>NEWS</h2>
-                    <p>最新消息</p>
-                </div>
-
-                <!--公告顯示-->
-                <!-- main.js 會依卡片寬度計算切換距離，手機與電腦共用同一份公告。 -->
-                <div class="news-carousel">
-
-                    <!--左按鈕-->
-                    <button class="news-button" id="news-prev" type="button" aria-label="上一則公告">
-                        ◀
-                    </button>
-
-                    <!--公告內容-->
-                    <div class="news-window">
-
-                        <div class="news-list">
-
-
-                            <article class="news-card">
-
-                                <div class="image-placeholder">
-                                    <video muted loop playsinline preload="none" poster="images/character/t.webp" aria-label="角色棠的遊戲內動畫">
-                                        <source src="images/home/GIF.webm" type="video/webm">
-                                    </video>
-                                </div>
-
-                                <h3>角色「棠」遊戲內動畫完成</h3>
-
-                                <p class="news-date">2026.10.18</p>
-
-                            </article>
-
-                            <article class="news-card">
-
-                                <div class="image-placeholder">
-                                    <img src="./images/home/IMG_8204.png" alt="青的角色立繪與人設" loading="lazy" decoding="async">
-                                </div>
-
-                                <h3>角色「青」立繪及人設完成</h3>
-
-                                <p class="news-date">2026.10.15</p>
-
-                            </article>
-
-                            <article class="news-card">
-
-                                <div class="image-placeholder">
-                                    <img src="./images/home/20261013_2.png" alt="棠的角色立繪優化" loading="lazy" decoding="async">
-                                </div>
-
-                                <h3>角色「棠」立繪優化</h3>
-
-                                <p class="news-date">2026.10.14</p>
-
-                            </article>
-
-
-                            <!--公告1-->
-                            <article class="news-card">
-
-                                <div class="image-placeholder">
-                                    <img src="./images/home/202610021.jpg" alt="棠的配音確認公告" loading="lazy" decoding="async">
-                                </div>
-
-                                <h3>角色「棠」CV已經確認</h3>
-
-                                <p class="news-date">2026.10.11</p>
-
-                            </article>
-
-                            <!--公告2-->
-                            <article class="news-card">
-
-                                <div class="image-placeholder">
-                                    <img src="./images/home/t.png" alt="棠的角色立繪與人設" loading="lazy" decoding="async">
-                                </div>
-
-                                <h3>角色「棠」立繪及人設完成</h3>
-
-                                <p class="news-date">2026.10.07</p>
-
-                            </article>
-
-                            <!--公告3-->
-                            <article class="news-card">
-
-                                <div class="image-placeholder">
-                                    <img src="./images/home/news-test02.jpg" alt="心魔概念圖" loading="lazy" decoding="async">
-                                </div>
-
-                                <h3>「心魔」概念圖完成</h3>
-
-                                <p class="news-date">2026.10.05</p>
-
-                            </article>
-
-                        </div>
-                    </div>
-
-                    <button class="news-button" id="news-next" type="button" aria-label="下一則公告">
-                        ▶
-                    </button>
-
-                </div>
-
-            </section>
-
-            <!--下載-->
-            <section class="download">
-
-                <!--下載內容-->
-                <div class="download-list">
-
-                    <!--
-                    <a class="download-card" href="#" target="_blank" rel="noopener noreferrer">
-
-                        <div class="download-icon">
-                            <img src="./images/home/pc_logo.png">
-                        </div>
-
-                        <div class="download-info">
-                            <h3>Windows</h3>
-                            <p>遊戲下載</p>
-                        </div>
-
-                    </a>
-
-                    <a class="download-card" href="#" target="_blank" rel="noopener noreferrer">
-
-                        <div class="download-icon">
-                            <img src="./images/home/steam-logo.webp">
-                        </div>
-
-                        <div class="download-icon">
-                            <h3>Steam</h3>
-                            <p>商店葉面</p>
-                        </div>
-
-                    </a>
-                -->
-
-                    <a class="download-card" href="./demo/index.html" target="_blank" rel="noopener noreferrer">
-                        <div class="web_demo">
-                            <strong>瀏覽器試玩</strong><br>
-                            首次載入需下載遊戲資料，請稍候。<br>
-                            於新分頁開啟
-                        </div>
-                    </a>
-
-                </div>
-
-            </section>
-
-        </main>
-
-        <!--頁底-->
-        <footer>
-
-            <!--社群-->
-            <div class="social-links">
-
-                <a href="https://discord.gg/ztVHWFdPF4" target="_blank" rel="noopener noreferrer">
-                    <img src="./images/dc_logo.png" alt="Discord" width="50" height="50" loading="lazy">
-                    <br>
-                    dc
-                </a>
-                <a href="https://www.instagram.com/reverse_senpai404?stkn=MWNvcHlrZG5kcXJsaA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
-                    <img src="./images/ig_logo.png" alt="Instagram" width="50" height="50" loading="lazy">
-                    <br>
-                    ig
-                </a>
-
-            </div>
-
-            <p> 長得像學妹的學弟和長得像學長的學姐 </p>
-
-        </footer>
-
-        <!--導入js-->
-        <!-- 放在頁面底部，讓互動程式執行前可先取得上方元素。 -->
-        <script src="js/main.js"></script>
-
-    </body>
-
-</html>
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>首頁｜長得像學妹的學弟和長得像學長的學姐 ・ Reverse Senpai 404</title>
+<meta name="description" content="九月開學前，青第一次走進那間酒吧。從一杯蜂蜜酒開始的校園戀愛視覺小說。"><meta name="theme-color" content="#201626">
+<link rel="icon" href="jelly.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>
+<body class="index"><a href="#main" class="skip">跳到主要內容</a>
+<header><a class="brand" href="index.html" aria-label="長得像學妹的學弟和長得像學長的學姐 首頁"><img src="jelly.svg" alt=""><span>長得像<em>學妹</em>的學弟<br>和長得像<em>學長</em>的學姐</span></a><nav id="nav" aria-label="官網導覽"><a href="index.html" aria-current="page">首頁</a><a href="about.html">遊戲介紹</a><a href="character.html">角色</a><a href="story.html">世界觀</a><a href="index.html#news">最新消息</a></nav><div class="tools"><button class="music" aria-label="播放主題音樂" aria-pressed="false"><i></i><i></i><i></i><i></i><i></i><span>BGM</span></button><a class="play" href="demo/index.html"><i></i>立即試玩</a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="開啟選單"><i></i><i></i></button></div></header>
+<main id="main"><section class="hero" aria-label="九月篇主視覺">
+<div class="heroart"><img src="art/encounter.webp" alt="吧檯的暖光下，青望著正在調酒的棠" fetchpriority="high"><div class="place street" hidden></div><div class="place bar" hidden></div></div>
+<div class="dust" aria-hidden="true"></div>
+<div class="intro">
+<p class="cap line">REVERSE SENPAI 404</p>
+<h1><span>長得像<em>學妹</em>的學弟</span><span><i>和</i>長得像<em>學長</em>的學姐</span></h1>
+<div class="accent" aria-hidden="true">✦</div>
+<p class="lead" id="quote" aria-live="polite">「下輩子，我還要當一隻水母。」</p>
+<div class="cta"><a class="play" href="demo/index.html"><i></i>立即試玩</a><a class="under" href="story.html">走進晴川市　→</a></div>
+</div>
+<div class="herofoot"><a class="scroll" href="#news">SCROLL <b>↓</b></a>
+<div class="slider"><button aria-label="上一張" data-step="-1">←</button><span id="slideNum">01</span><div class="track"><i></i></div>03<button aria-label="下一張" data-step="1">→</button></div></div>
+</section>
+<section class="paper pad updates" id="news"><div class="heading"><div><div class="cap line">NEWS</div><h2>最新消息</h2></div><div class="arrows"><button data-news="-1" aria-label="上一組消息">←</button><button data-news="1" aria-label="下一組消息">→</button></div></div>
+<div id="articles"></div></section>
+<section class="pair"><div class="place bar"></div><div class="words"><div class="cap line">THE STORY</div><h2>一件借來的黑上衣，<br>兩次意外的相遇。</h2><p>青只想悄悄把衣服還了，忘掉自己在酒吧說過的蠢話。偏偏開學第一堂課，站在講台上的助教，就是那晚叫他「小水母」的人。</p><a class="under" href="about.html">認識遊戲　→</a></div></section>
+<section class="paper pad castlink"><div><div class="cap line">CHARACTERS</div><h2>先認識誰？</h2></div><div class="names"></div></section><section class="closing"><div><span class="cap">SEPTEMBER　/　0.3.1</span><h2>到家了，跟我說一聲。</h2><p>九月篇收錄序章與第一章。建議使用電腦瀏覽器，戴上耳機遊玩。</p><a class="play" href="demo/index.html"><i></i>立即試玩</a></div></section></main>
+<footer><a class="brand" href="index.html" aria-label="Reverse Senpai 404 首頁"><img src="jelly.svg" alt=""><span>Reverse Senpai<b>4 0 4</b></span></a><div><a href="https://www.instagram.com/reverse_senpai404/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://discord.gg/ztVHWFdPF4" target="_blank" rel="noopener">Discord ↗</a></div><small>© 2026 Reverse Senpai 404</small></footer>
+<audio id="theme" preload="none" loop src="art/theme.wav"></audio><div id="notice" role="status"></div>
+<dialog aria-labelledby="popTitle"><button class="close" aria-label="關閉">×</button><div id="pop"></div></dialog></body></html>

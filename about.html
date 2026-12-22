@@ -1,148 +1,21 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
-
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <title>遊戲介紹｜長得像學妹的學弟和長得像學長的學姐</title>
-        <meta name="description" content="了解《長得像學妹的學弟和長得像學長的學姐》的遊戲特色，體驗結合劇情對話、角色互動與小遊戲的 2D 視覺小說。">
-
-        <!-- 先載入共用樣式，再載入本頁樣式；後載入者可調整相同選擇器。 -->
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/about.css">
-    </head>
-
-    <body>
-        <a class="skip-link" href="#main-content">跳至主要內容</a>
-
-        <!--上方導覽列 -->
-        <!-- 四個頁面共用此導覽結構，main.js 會標記目前頁面並控制手機選單。 -->
-        <header>
-
-            <!--logo-->
-            <div class="logo">
-                <a href="index.html">
-                    <img src="./images/logo.jpg" alt="長得像學妹的學弟和長得像學長的學姐 首頁">
-                </a>
-            </div>
-
-            <button class="menu-button" id="menu-button" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="main-nav">
-                ☰
-            </button>
-
-            <nav id="main-nav" aria-label="主要導覽">
-                <a href="index.html">首頁</a>
-                <a href="about.html">介紹</a>
-                <a href="story.html">世界觀</a>
-                <a href="character.html">角色</a>
-            </nav>
-
-        </header>
-
-        <main id="main-content" tabindex="-1" class="about-page">
-
-            <!--標題-->
-            <section class="about-hero">
-
-                <div class="section-title">
-                    <h1>ABOUT GAME</h1>
-                    <p>遊戲介紹</p>
-                </div>
-
-                <!--主畫面-->
-                <div class="about-main-image">
-                    <img src="./images/about/game-preview.webp" alt="遊戲畫面預覽" decoding="async">
-                </div>
-
-                <div class="about-intor">
-                    <p class="about-kicker">一場誤會，一段意想不到的日常。</p>
-                    <h2>長得像學妹的學弟和長得像學長的學姐</h2>
-
-                    <p>
-                        《長得像學妹的學弟和長得像學長的學姐》
-                        是一款結合角色互動與小遊戲的 2D 視覺小說。
-                        透過生動的對話與畫面演出，走進角色們的日常生活，
-                        並在故事中的特定時刻親自參與互動，體驗一段充滿意外與趣味的校園故事。
-                    </p>
-                    <!-- 遊戲特色標籤與頁內捲動入口。 -->
-                    <div class="about-genres"><span>2D 視覺小說</span><span>角色互動</span><span>互動小遊戲</span></div>
-                    <a class="about-explore" href="#game-features">探索遊戲特色 <span aria-hidden="true">↓</span></a>
-                </div>
-
-            </section>
-
-            <!--特色-->
-            <!-- 替換特色圖片時同步更新 alt，圖片依原比例呈現。 -->
-            <section class="features" id="game-features">
-
-                <!--特色1-->
-                <div class="feature">
-
-                    <div class="feature-number">01</div>
-
-                    <div class="feature-image">
-                        <img src="./images/about/feature-story.webp" alt="青與棠的劇情對話畫面" loading="lazy" decoding="async">
-                    </div>
-
-                    <div class="feature-text">
-                        <span>FEATURE 01</span>
-
-                        <h2>劇情體驗</h2>
-                        <h3>在對話之間，走進他們的故事</h3>
-                        <p>以視覺小說的形式展開故事，透過角色之間的對話、表情與畫面演出，逐步帶領玩家認識每一位角色。隨著劇情推進，平凡的日常也將逐漸展現出不同的面貌。跟隨角色們的腳步，體驗一段充滿反差與意外的校園故事。</p>
-                    </div>
-
-                </div>
-
-                <!--特色2-->
-                <div class="feature reverse">
-
-                    <div class="feature-number">02</div>
-
-                    <div class="feature-image">
-                        <img src="./images/about/feature-minigame.webp" alt="互動小遊戲畫面" loading="lazy" decoding="async">
-                    </div>
-
-                    <div class="feature-text">
-                        <span>FEATURE 02</span>
-
-                        <h2>互動小遊戲</h2>
-                        <h3>不只是閱讀，更要親自參與</h3>
-                        <p>除了閱讀劇情，遊戲還將在特定情節中加入互動小遊戲，讓玩家不再只是故事的旁觀者。透過簡單直覺的操作完成挑戰，在不同的互動環節中感受劇情的節奏變化，為視覺小說增添更多參與感與趣味性。</p>
-                    </div>
-
-                </div>
-
-            </section>
-
-        </main>
-
-        <!--頁底-->
-        <footer>
-
-            <div class="social-links">
-
-                <a href="https://discord.gg/ztVHWFdPF4" target="_blank" rel="noopener noreferrer">
-                    <img src="./images/dc_logo.png" alt="Discord" width="50" height="50" loading="lazy">
-                    <br>
-                    dc
-                </a>
-                <a href="https://www.instagram.com/reverse_senpai404?stkn=MWNvcHlrZG5kcXJsaA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
-                    <img src="./images/ig_logo.png" alt="Instagram" width="50" height="50" loading="lazy">
-                    <br>
-                    ig
-                </a>
-
-            </div>
-
-            <p> 長得像學妹的學弟和長得像學長的學姐 </p>
-
-        </footer>
-
-        <!-- 放在頁面底部，讓互動程式執行前可先取得上方元素。 -->
-        <script src="js/main.js"></script>
-
-    </body>
-
-</html>
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>遊戲介紹｜長得像學妹的學弟和長得像學長的學姐 ・ Reverse Senpai 404</title>
+<meta name="description" content="探索行李、回覆訊息，走進青與棠的九月。"><meta name="theme-color" content="#201626">
+<link rel="icon" href="jelly.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>
+<body class="about"><a href="#main" class="skip">跳到主要內容</a>
+<header><a class="brand" href="index.html" aria-label="長得像學妹的學弟和長得像學長的學姐 首頁"><img src="jelly.svg" alt=""><span>長得像<em>學妹</em>的學弟<br>和長得像<em>學長</em>的學姐</span></a><nav id="nav" aria-label="官網導覽"><a href="index.html">首頁</a><a href="about.html" aria-current="page">遊戲介紹</a><a href="character.html">角色</a><a href="story.html">世界觀</a><a href="index.html#news">最新消息</a></nav><div class="tools"><button class="music" aria-label="播放主題音樂" aria-pressed="false"><i></i><i></i><i></i><i></i><i></i><span>BGM</span></button><a class="play" href="demo/index.html"><i></i>立即試玩</a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="開啟選單"><i></i><i></i></button></div></header>
+<main id="main"><section class="paper pad inner"><div class="cap line">GAME　 /　 01</div><h1>遊戲介紹</h1>
+<div class="feature"><div><h2>一句晚安，<br>你會怎麼回？</h2><p>青和棠的故事發生在一個學年裡。從第一次搬出家門，到有人開始等你報平安，許多變化都藏在不起眼的小事裡。</p><p>這是一款以閱讀為主的單一結局視覺小說。你可以決定先翻哪一箱行李、回覆哪一句話，聽見不同的玩笑與心事。</p><a class="play" href="demo/index.html"><i></i>立即試玩</a></div><button data-shot="omenu" aria-label="放大遊戲標題畫面"><img src="art/omenu.jpg" alt="九月篇主選單"></button></div></section>
+<section class="pad gallery"><div class="cap line">IN GAME</div><h2>九月篇，從這裡開始</h2><div class="shots">
+<article><button data-shot="moving"><img src="art/moving.jpg" alt="搬家日青與母親的對話"></button><small>序章　／　酒醉的小水母</small><h3>拆開搬家的紙箱</h3><p>五件物品，五段日常。看看畢業照裡的那張臉，或讀讀母親偷偷留下的便條。整理兩件就能出門。</p></article>
+<article><button data-shot="phone"><img src="art/phone.jpg" alt="遊戲內癒傳來的手機訊息"></button><small>第一章　／　怎麼又是妳</small><h3>在手機裡留下回音</h3><p>從癒的催促到棠的晚安，讀訊息、逛校園板。第一章最後，三種報平安的方式會換來不同的回答。</p></article>
+<article><button data-shot="coins"><img src="art/coins.jpg" alt="清點硬幣的限時操作畫面"></button><small>番外測試　／　清點硬幣</small><h3>打烊前的三十秒</h3><p>趁硬幣消失前點擊，把金、銀、銅幣計入營業額。從主選單就能單獨挑戰，也可以提前結算。</p></article>
+</div></section>
+<section class="paper pad specs"><div class="cap line">PRODUCT</div><h2>作品資訊</h2>
+<dl><dt>遊戲名稱</dt><dd>長得像學妹的學弟和長得像學長的學姐</dd><dt>類型</dt><dd>校園戀愛・視覺小說・互動小遊戲</dd><dt>語言</dt><dd>繁體中文</dd><dt>試玩內容</dt><dd>九月篇 v0.3.1　／　序章、第一章、番外測試</dd><dt>遊玩平台</dt><dd>瀏覽器開放試玩。Windows 正式版與 Steam 發行日期未定。</dd><dt>操作方式</dt><dd>點擊或按空白鍵推進對話，按 Esc 開啟遊戲選單。手機建議橫向遊玩。</dd></dl></section><section class="closing"><div><span class="cap">SEPTEMBER　/　0.3.1</span><h2>到家了，跟我說一聲。</h2><p>九月篇收錄序章與第一章。建議使用電腦瀏覽器，戴上耳機遊玩。</p><a class="play" href="demo/index.html"><i></i>立即試玩</a></div></section></main>
+<footer><a class="brand" href="index.html" aria-label="Reverse Senpai 404 首頁"><img src="jelly.svg" alt=""><span>Reverse Senpai<b>4 0 4</b></span></a><div><a href="https://www.instagram.com/reverse_senpai404/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://discord.gg/ztVHWFdPF4" target="_blank" rel="noopener">Discord ↗</a></div><small>© 2026 Reverse Senpai 404</small></footer>
+<audio id="theme" preload="none" loop src="art/theme.wav"></audio><div id="notice" role="status"></div>
+<dialog aria-labelledby="popTitle"><button class="close" aria-label="關閉">×</button><div id="pop"></div></dialog></body></html>
