@@ -4,26 +4,26 @@
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <title>404demo</title>
+  <title>Reverse Senpai 404</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="manifest" href="manifest.json" crossorigin="use-credentials" />
-  <link rel="icon" href="icons/icon-72x72.png" sizes="72x72" type="image/png" />
-  <link rel="icon" href="icons/icon-96x96.png" sizes="96x96" type="image/png" />
-  <link rel="icon" href="icons/icon-128x128.png" sizes="128x128" type="image/png" />
-  <link rel="icon" href="icons/icon-144x144.png" sizes="144x144" type="image/png" />
-  <link rel="icon" href="icons/icon-152x152.png" sizes="152x152" type="image/png" />
-  <link rel="icon" href="icons/icon-192x192.png" sizes="192x192" type="image/png" />
-  <link rel="icon" href="icons/icon-384x384.png" sizes="384x384" type="image/png" />
-  <link rel="icon" href="icons/icon-512x512.png" sizes="512x512" type="image/png" />
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <!-- ios support -->
-  <link rel="apple-touch-icon" href="icons/icon-72x72.png" sizes="72x72" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-96x96.png" sizes="96x96" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-128x128.png" sizes="128x128" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-144x144.png" sizes="144x144" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-152x152.png" sizes="152x152" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-192x192.png" sizes="192x192" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-384x384.png" sizes="384x384" type="image/png" />
-  <link rel="apple-touch-icon" href="icons/icon-512x512.png" sizes="512x512" type="image/png" />
+  
+  
+  
+  
+  
+  
+  
+  
 
   <meta name="theme-color" content="#000" />
 
@@ -180,22 +180,27 @@
 
   </style>
 
-</head>
+<link rel="icon" href="../jelly.svg"><style>
+ #presplash{object-fit:cover;opacity:.7}#statusDiv{min-width:0;max-width:92%;margin-top:12px;color:#ffe8ca;background:#201829de}
+ #ContextContainer.shown{background:#1a1423f2;padding-bottom:10px}
+ #ContextMenu a{background:#362536;color:#fff2de}
+ #ContextButton:focus-visible{outline:2px solid peachpuff}
+ </style></head>
 
 <body>
   <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex=-1></canvas>
   <div id="overlayDiv"></div>
 
-  <img id="presplash" src="web-presplash.jpg">
+  <img id="presplash" src="../art/encounter.webp" alt="正在載入九月篇…">
 
   <div id="ContextContainer">
-    <a id="ContextButton">&#8801;</a><br />
-    <div id="ContextMenu" style="display: none;">
+    <a title="選單與返回官網" aria-label="遊戲選單與返回官網" tabindex="0" role="button" id="ContextButton">&#8801;</a><br />
+    <div id="ContextMenu" style="display: none;"><a href="../index.html">返回官網（請先存檔）</a>
       <input id="ID_SavegamesImport" type="file" onchange="onSavegamesImport(this)" accept="application/zip"
         style=display:none></input>
-      <a href="javascript:document.getElementById('ID_SavegamesImport').click();">Import Saves</a>
-      <a href="javascript:onSavegamesExport();">Export Saves</a>
-      <a href="javascript:FSDownload('/log.txt', 'text/plain');">Download Log</a>
+      <a href="javascript:document.getElementById('ID_SavegamesImport').click();">匯入存檔</a>
+      <a href="javascript:onSavegamesExport();">匯出存檔</a>
+      <a href="javascript:FSDownload('/log.txt', 'text/plain');">下載紀錄</a>
       <a href="https://www.renpy.org/" target="_blank">
           Powered by Ren'Py
       </a>
@@ -220,7 +225,7 @@
       window.gameZipURL = 'game.zip';
 
       // Register the service worker.
-      if (navigator.serviceWorker) {
+      if (false) {
           if (!navigator.serviceWorker.controller) {
               navigator.serviceWorker.register('./service-worker.js', { updateViaCache: 'all' });
           }
@@ -228,6 +233,6 @@
   </script>
   <script src="renpy-pre.js"></script>
   <script async type="text/javascript" src="renpy.js"></script>
-</body>
+<script>const contextOpener=document.querySelector('#ContextButton');contextOpener.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();contextOpener.click()}}</script></body>
 
 </html>
